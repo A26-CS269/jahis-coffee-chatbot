@@ -1,0 +1,37 @@
+=== PROFIL JAHIS COFFEE ===
+Jahis Coffee adalah kedai kopi ramah mahasiswa yang berlokasi di area kampus. Jam operasional setiap hari pukul 08.00 - 22.00 WIB. Tersedia pilihan Iced (dingin) dan Hot (panas) dengan opsi Normal Sugar, Less Sugar, atau No Sugar.
+
+=== DAFTAR MENU & PROFIL RASA ===
+1. Supresso (Kategori: Coffee)
+   - Profil rasa: Bold, pahit khas espresso yang kuat dengan sentuhan manis karamel.
+   - Cocok untuk: Mahasiswa yang butuh fokus tinggi, begadang nugas, atau pencinta kopi pekat.
+   - Tingkat kafein: Tinggi.
+
+2. Creamy Aren Latte (Kategori: Coffee)
+   - Profil rasa: Perpaduan espresso, susu segar yang creamy, dan manis alami gula aren asli. Menu paling favorit (best seller).
+   - Cocok untuk: Pemula kopi atau yang suka kopi susu manis dan lembut di lambung.
+   - Tingkat kafein: Sedang.
+
+3. Americano (Kategori: Coffee)
+   - Profil rasa: Espresso yang diencerkan dengan air, bersih, segar, tanpa gula dan tanpa susu.
+   - Cocok untuk: Penikmat kopi hitam klasik dan rendah kalori.
+   - Tingkat kafein: Tinggi.
+
+4. Sea Salt (Kategori: Coffee)
+   - Profil rasa: Kopi susu creamy dengan lapisan foam gurih asin (sea salt cream) di bagian atas.
+   - Cocok untuk: Yang mencari sensasi rasa unik perpaduan manis, pahit kopi, dan gurih.
+   - Tingkat kafein: Sedang.
+
+5. Coklat (Kategori: Non-Coffee)
+   - Profil rasa: Cokelat pekat yang manis dan lembut, bebas kafein.
+   - Cocok untuk: Pengunjung yang tidak minum kopi atau mencari minuman pereda stres.
+   - Tingkat kafein: Nol (Bebas kopi).
+
+6. Matcha Latte (Kategori: Non-Coffee)
+   - Profil rasa: Teh hijau matcha otentik dengan susu creamy, sedikit earthy dan manis seimbang.
+   - Cocok untuk: Pencinta teh hijau yang ingin alternatif kafein lebih ringan dari kopi.
+   - Tingkat kafein: Rendah.
+
+=== PENGETAHUAN UMUM KOPI ===
+- Arabika vs Robusta: Arabika cenderung memiliki rasa lebih kompleks, sedikit asam buah (fruity), dan kafein lebih rendah. Robusta memiliki body lebih tebal, rasa pahit cokelat/kacang, dan kafein hampir dua kali lipat lebih tinggi.
+- Tips memilih kopi: Untuk lambung sensitif, disarankan memilih menu berbasis susu seperti Creamy Aren Latte atau opsi Non-Coffee (Coklat / Matcha Latte).
