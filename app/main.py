@@ -5,7 +5,6 @@ from typing import List, Literal
 from dotenv import load_dotenv
 from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
-from fastapi.responses import HTMLResponse, FileResponse
 from pydantic import BaseModel, Field
 from google import genai
 from google.genai import types
@@ -19,8 +18,6 @@ if not API_KEY:
 APP_DIR = Path(__file__).resolve().parent
 BASE_DIR = APP_DIR.parent
 KNOWLEDGE_PATH = BASE_DIR / "data" / "coffee_knowledge.txt"
-HTML_PATH = APP_DIR / "index.html"
-LOGO_PATH = APP_DIR / "logo.png"
 
 COFFEE_KNOWLEDGE = KNOWLEDGE_PATH.read_text(encoding="utf-8")
 client = genai.Client(api_key=API_KEY)
@@ -55,10 +52,13 @@ app = FastAPI(
     version="1.0.0",
 )
 
+raw_origins = os.getenv("ALLOWED_ORIGINS", "*")
+ALLOWED_ORIGINS = [origin.strip() for origin in raw_origins.split(",") if origin.strip()] or ["*"]
+
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*"],
-    allow_credentials=True,
+    allow_origins=ALLOWED_ORIGINS,
+    allow_credentials=ALLOWED_ORIGINS != ["*"],
     allow_methods=["*"],
     allow_headers=["*"],
 )
@@ -78,19 +78,17 @@ class ChatResponse(BaseModel):
     reply: str
 
 
-@app.get("/", response_class=HTMLResponse)
-def serve_chat_ui():
-    return HTML_PATH.read_text(encoding="utf-8")
-
-
-@app.get("/logo.png")
-def serve_logo():
-    return FileResponse(LOGO_PATH)
-
-
-@app.get("/chat.js")
-def serve_chat_js():
-    return FileResponse(APP_DIR / "chat.js", media_type="application/javascript")
+@app.get("/")
+def root():
+    return {
+        "name": "Sobat Kopi Jahis — Chatbot API",
+        "status": "ok",
+        "docs": "/docs",
+        "endpoints": {
+            "health": "GET /health",
+            "chat": "POST /chat",
+        },
+    }
 
 
 @app.get("/health")
