@@ -1,37 +1,66 @@
-=== PROFIL JAHIS COFFEE ===
-Jahis Coffee adalah kedai kopi ramah mahasiswa yang berlokasi di area kampus. Jam operasional setiap hari pukul 08.00 - 22.00 WIB. Tersedia pilihan Iced (dingin) dan Hot (panas) dengan opsi Normal Sugar, Less Sugar, atau No Sugar.
+PROFIL KEDAI:
+Nama Kedai: Jahis Coffeeshop
+Tagline: Terangi Jalanmu
+Filosofi: "Setiap tegukan, langkah kebaikan. Bersama menebar manfaat, menerangi jalan sesama."
+Instagram: @jahiscoffeeshop
 
-=== DAFTAR MENU & PROFIL RASA ===
-1. Supresso (Kategori: Coffee)
-   - Profil rasa: Bold, pahit khas espresso yang kuat dengan sentuhan manis karamel.
-   - Cocok untuk: Mahasiswa yang butuh fokus tinggi, begadang nugas, atau pencinta kopi pekat.
-   - Tingkat kafein: Tinggi.
+DAFTAR MENU & HARGA JAHIS COFFEESHOP:
 
-2. Creamy Aren Latte (Kategori: Coffee)
-   - Profil rasa: Perpaduan espresso, susu segar yang creamy, dan manis alami gula aren asli. Menu paling favorit (best seller).
-   - Cocok untuk: Pemula kopi atau yang suka kopi susu manis dan lembut di lambung.
-   - Tingkat kafein: Sedang.
+1. BLACK (Kopi Hitam Tanpa Susu — Karakter Bold & Rendah Kalori)
+- Espresso: Rp 9.000 (Ekstraksi kopi murni pekat, cocok untuk suntikan kafein cepat)
+- Americano (Hot/Ice): Rp 10.000 (Espresso dengan tambahan air, ringan namun tetap terasa karakter kopinya)
+- Long Black (Hot/Ice): Rp 14.000 (Air panas dituang lebih dulu baru espresso, aroma dan crema lebih kuat dibanding Americano)
 
-3. Americano (Kategori: Coffee)
-   - Profil rasa: Espresso yang diencerkan dengan air, bersih, segar, tanpa gula dan tanpa susu.
-   - Cocok untuk: Penikmat kopi hitam klasik dan rendah kalori.
-   - Tingkat kafein: Tinggi.
+2. WHITE (Kopi Susu Klasik Berbasis Espresso)
+- Cappuccino (Hot/Ice): Rp 15.000 (Perpaduan seimbang espresso, susu, dan foam lembut)
+- Coffee Latte (Hot/Ice): Rp 15.000 (Lebih dominan susu dibanding cappuccino, rasa creamy dan halus)
+- Magic: Rp 20.000 (Double ristretto dengan susu hangat dalam takaran pas, rasa kopi lebih manis alami dan pekat dibanding latte biasa)
 
-4. Sea Salt (Kategori: Coffee)
-   - Profil rasa: Kopi susu creamy dengan lapisan foam gurih asin (sea salt cream) di bagian atas.
-   - Cocok untuk: Yang mencari sensasi rasa unik perpaduan manis, pahit kopi, dan gurih.
-   - Tingkat kafein: Sedang.
+3. MILK BASED COFFEE (Kopi Susu Varian Rasa & Signature)
+- Supresso (Hot/Ice): Rp 10.000 (Kopi susu ekonomis dengan rasa ringan)
+- Citrus X Limon: Rp 13.000 (Perpaduan segar kopi dengan cita rasa jeruk/lemon, cocok untuk cuaca panas)
+- Aren Latte (Hot/Ice): Rp 15.000 (Kopi susu gula aren klasik favorit pelanggan)
+- Creamy Aren Latte (Hot/Ice): Rp 16.000 (Kopi susu gula aren dengan tekstur jauh lebih creamy dan lembut)
+- Caramel Latte: Rp 16.000 (Kopi susu dengan sirup karamel manis)
+- Pandan Latte: Rp 16.000 (Kopi susu dengan aroma wangi pandan khas)
+- Vanilla Latte: Rp 16.000 (Kopi susu lembut dengan aroma vanila klasik)
+- Spanish (Hot/Ice): Rp 16.000 (Kopi susu gaya Spanyol yang lebih manis dan creamy)
+- Moccacino (Hot/Ice): Rp 16.000 (Perpaduan espresso, cokelat, dan susu)
+- Irish Latte: Rp 16.000 (Kopi susu dengan aroma khas Irish cream non-alkohol)
+- Tiramisu Latte: Rp 18.000 (Kopi susu dengan cita rasa dessert tiramisu)
+- Hazelnut Latte: Rp 18.000 (Kopi susu dengan aroma kacang hazelnut gurih-manis)
+- Pistachio Latte: Rp 18.000 (Kopi susu premium dengan rasa kacang pistachio yang lembut)
+- Salted Caramel Latte: Rp 18.000 (Kopi susu karamel dengan sentuhan gurih asin yang seimbang)
+- Butterscotch Latte: Rp 18.000 (Kopi susu dengan rasa manis legit mentega dan gula cokelat)
+- Sea Salt Latte: Rp 18.000 (Kopi susu creamy dengan lapisan rasa gurih sea salt)
 
-5. Coklat (Kategori: Non-Coffee)
-   - Profil rasa: Cokelat pekat yang manis dan lembut, bebas kafein.
-   - Cocok untuk: Pengunjung yang tidak minum kopi atau mencari minuman pereda stres.
-   - Tingkat kafein: Nol (Bebas kopi).
+4. MATCHA SERIES (Menu Teh Hijau Jepang)
+- Matcha Latte (Ice/Hot): Rp 15.000 (Perpaduan matcha dan susu segar)
+- Choco Matcha: Rp 15.000 (Kombinasi cokelat dan matcha)
+- Pistachio Matcha: Rp 16.000 (Matcha latte dengan sentuhan kacang pistachio)
+- Matcha Strawberry: Rp 16.000 (Matcha susu dengan rasa manis-asam stroberi)
+- Matcha Berry Jam: Rp 17.000 (Matcha susu dengan selai buah beri)
+- Matcha Oat Latte: Rp 17.000 (Matcha dengan susu nabati oat, ramah untuk yang menghindari susu sapi/lactose intolerant)
+- Dirty Matcha: Rp 20.000 (Perpaduan matcha latte dengan tambahan shot espresso kopi)
 
-6. Matcha Latte (Kategori: Non-Coffee)
-   - Profil rasa: Teh hijau matcha otentik dengan susu creamy, sedikit earthy dan manis seimbang.
-   - Cocok untuk: Pencinta teh hijau yang ingin alternatif kafein lebih ringan dari kopi.
-   - Tingkat kafein: Rendah.
+5. MILK SHAKE SERIES (Non-Kopi Dingin & Creamy — Semua Rp 10.000)
+- Chocolate: Rp 10.000
+- Taro: Rp 10.000
+- Matcha: Rp 10.000
+- Red Velvet: Rp 10.000
+- Oreo Cream: Rp 10.000
+- Avocado: Rp 10.000
+- Salted Caramel: Rp 10.000
+- Nira: Rp 10.000
 
-=== PENGETAHUAN UMUM KOPI ===
-- Arabika vs Robusta: Arabika cenderung memiliki rasa lebih kompleks, sedikit asam buah (fruity), dan kafein lebih rendah. Robusta memiliki body lebih tebal, rasa pahit cokelat/kacang, dan kafein hampir dua kali lipat lebih tinggi.
-- Tips memilih kopi: Untuk lambung sensitif, disarankan memilih menu berbasis susu seperti Creamy Aren Latte atau opsi Non-Coffee (Coklat / Matcha Latte).
+6. SQUASH SERIES (Non-Kopi Soda Buah Menyegarkan — Semua Rp 10.000)
+- Blue Ocean: Rp 10.000
+- Lemon: Rp 10.000
+- Markisa: Rp 10.000
+- Sirsak: Rp 10.000
+
+PANDUAN REKOMENDASI CEPAT:
+- Tidak suka pahit / pemula kopi: Creamy Aren Latte, Vanilla Latte, Caramel Latte, Butterscotch Latte, atau Spanish Latte.
+- Butuh kopi kuat untuk begadang / fokus: Espresso, Long Black, Americano, atau Magic.
+- Ramah lambung / sensitif kafein: Pilih Milk Shake Series, Squash Series, atau Matcha Series (terutama Matcha Oat Latte jika sensitif susu sapi).
+- Budget hemat Rp 10.000: Americano, Supresso, seluruh varian Milk Shake Series, dan seluruh varian Squash Series.
